@@ -10,3 +10,7 @@ Allô est ce que tu m'entends donc est ce que ça va être comité ou pas ce tru
 
 Une issue quand je l'ouvre, ça fit bien le ripot.
 
+## 2026-11-28 00:49:29
+
+oui alors du coup là on va on va aller sur du coup l'humain paris c'est ça
+
