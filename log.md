@@ -2,3 +2,7 @@
 
 2. Dévissez l'attache de l'amortisseur et l'amortisseur.
 
+## 2026-12-05 16:34:45
+
+Merci d'avoir regardé cette vidéo.
+
