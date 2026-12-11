@@ -6,3 +6,7 @@
 
 Merci d'avoir regardé cette vidéo.
 
+## 2026-12-11 13:12:37
+
+Sous-titres réalisés par l'Amara.org
+
